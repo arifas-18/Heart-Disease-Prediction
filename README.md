@@ -110,6 +110,7 @@ The final selected model was evaluated on the test dataset using standard classi
 | Model Name            | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 |----------------------|----------|-----------|--------|----------|---------|
 | Random Forest Classifier | 0.86     | 0.87      | 0.86   | 0.86     | 0.95    |
+
 The model achieved a high ROC-AUC score of 0.95, indicating excellent discrimination between patients with and without heart disease. The high recall for positive cases demonstrates the model’s effectiveness in identifying patients at risk.
 
 ---
