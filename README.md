@@ -103,6 +103,15 @@ Models were evaluated using the following metrics:
 These metrics helped assess both overall performance and the ability of the model to correctly identify heart disease cases.
 
 ---
+## Model Performance
+
+The final selected model was evaluated on the test dataset using standard classification metrics.
+
+| Model Name            | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+|----------------------|----------|-----------|--------|----------|---------|
+| Random Forest Classifier | 0.86     | 0.87      | 0.86   | 0.86     | 0.95    |
+
+---
 
 ## Results
 
