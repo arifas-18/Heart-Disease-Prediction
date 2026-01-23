@@ -1,41 +1,151 @@
-# Heart-Disease-Prediction
-This project predicts whether a person has heart disease using machine learning classification models.
+# Heart Disease Prediction Using Machine Learning
 
-# Problem Type
-Classification (Binary classification)
-# Dataset
+## Project Overview
 
-Heart disease dataset containing patient medical and health-related attributes.
+Heart disease is one of the leading causes of death worldwide. Early detection can help reduce the risk of severe complications and improve patient outcomes.  
+This project focuses on building a **machine learning classification model** to predict whether a person has heart disease based on various medical attributes.
 
-Target Variable:
+The project demonstrates an **end-to-end machine learning workflow**, including data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and evaluation using multiple classification algorithms.
 
-heart_disease_present
+---
 
-1 → Heart disease present
+## Problem Statement
 
-0 → No heart disease
-# Models Used
+To develop a machine learning model that can accurately predict the presence of heart disease using patient health data such as age, cholesterol level, blood pressure, and other clinical features.
 
-Logistic Regression
+---
 
-Random Forest Classifier
+## Objectives
 
-Gradient Boosting Classifier
-# Best Model
+- Analyze patient health data to identify important patterns
+- Perform data preprocessing and feature engineering
+- Train multiple machine learning classification models
+- Evaluate model performance using standard metrics
+- Compare models and identify the best-performing one
 
-Random Forest Classifier with the highest ROC AUC score.
-# Evaluation Metrics
+---
 
-Accuracy
+## Dataset Description
 
-Precision
+The dataset consists of patient medical records, where each row represents a single individual with various health-related attributes.
 
-Recall
+### Key Features:
+- Age  
+- Sex  
+- Chest pain type  
+- Resting blood pressure  
+- Cholesterol level  
+- Fasting blood sugar  
+- Resting ECG results  
+- Maximum heart rate achieved  
+- Exercise-induced angina  
+- ST depression  
+- Slope of ST segment  
+- Number of major vessels  
+- Thalassemia  
 
-F1-Score
+### Target Variable:
+- **1** → Presence of heart disease  
+- **0** → No heart disease  
 
-ROC AUC Score
-# Conclusion
+---
 
-The project demonstrates the use of machine learning to predict heart disease based on patient health data.
-The Random Forest model achieved the best performance and can support early disease detection.
+## Data Preprocessing
+
+The dataset was cleaned and prepared before model training. The following preprocessing steps were performed:
+
+- Handled missing and inconsistent values
+- Converted categorical variables into numerical format
+- Ensured feature consistency
+- Split data into training and testing sets
+
+These steps helped improve data quality and model performance.
+
+---
+
+## Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis was conducted to understand the structure and characteristics of the dataset.  
+EDA included analyzing the distribution of the target variable, studying relationships between key medical features, and examining correlations among numerical attributes.
+
+This analysis helped in identifying important predictors and guided model selection.
+
+---
+
+## Feature Engineering
+
+Feature engineering techniques were applied to improve model performance, including transforming categorical features and preparing numerical variables for machine learning algorithms.
+
+---
+
+## Machine Learning Models Used
+
+The following classification models were implemented and compared:
+
+- **Logistic Regression**
+- **Random Forest Classifier**
+- **Gradient Boosting Classifier**
+
+Each model was trained on the processed dataset and evaluated on unseen test data.
+
+---
+
+## Model Evaluation
+
+Models were evaluated using the following metrics:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC Score
+
+These metrics helped assess both overall performance and the ability of the model to correctly identify heart disease cases.
+
+---
+
+## Results
+
+Among the models tested, the **Random Forest Classifier** achieved the best overall performance, providing a good balance between precision and recall.  
+Ensemble models performed better than linear models, indicating the presence of non-linear relationships in the data.
+
+---
+
+## Tools & Technologies Used
+
+- **Programming Language:** Python  
+- **Libraries:**  
+  - Pandas  
+  - NumPy  
+  - Scikit-learn  
+  - Matplotlib  
+  - Seaborn  
+- **Environment:** Jupyter Notebook  
+- **Version Control:** Git & GitHub  
+
+---
+
+## Conclusion
+
+This project demonstrates the application of machine learning techniques in the healthcare domain to predict the presence of heart disease.  
+It highlights the importance of data preprocessing, exploratory analysis, and model evaluation in building reliable predictive systems.
+
+The project strengthened practical skills in data science, machine learning, and classification modeling.
+
+---
+
+## Future Improvements
+
+- Perform hyperparameter tuning for improved accuracy
+- Add more advanced models
+- Deploy the model as a web application
+- Integrate real-time patient data
+
+---
+
+## Acknowledgements
+
+This project was developed as part of learning and practicing machine learning concepts using real-world healthcare data.
+
+
+
